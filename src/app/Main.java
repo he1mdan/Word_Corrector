@@ -3,9 +3,9 @@ package app;
 public class Main {
 
     public static void main(String[] args) {
-        getOutput(Corrector().handleData(
-                new DataProvider())
-        );
+        Corrector corrector = new Corrector();
+        String output = corrector.handleData(new DataProvider().getData());
+        getOutput(output);
     }
 
     private static void getOutput(String output) {
